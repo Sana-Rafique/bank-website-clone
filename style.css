@@ -1,0 +1,54 @@
+body{
+    background-color: #24254a;
+    color: white;
+}
+ul{
+    display: flex;
+    list-style: none;
+    padding: 10px;
+    margin-left: 400px;
+    margin-bottom: 100px;
+    font-size: 10px;
+}
+li{
+    margin-top: -55px;
+    padding: 10px;
+}
+.color{
+    color: blue;
+}
+#bank{
+    font-size: 30px;
+    margin-left: 120px;
+}
+.container2{
+    margin-left: 650px;
+    margin-top: -360px;
+}
+.hero{
+margin-left: 90px;
+}
+#banking{
+    font-size: 50px;
+}
+#easy{
+    color: blue;
+}button{
+    border: 2px blue solid;
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+.hero2{
+    margin-left: 450px;
+    margin-top: -40px;
+
+}
+#truck{
+    font-size: 50px;
+}
+#para{
+  
+}
+
